@@ -1,0 +1,215 @@
+/*
+ * Token desain. SATU-SATUNYA tempat mengganti warna & font template.
+ * QA membaca --color-primary* dan --color-accent*: hue OKLCH/HSL 190 sampai 300 (biru/ungu) DITOLAK.
+ */
+@import 'tailwindcss';
+@import '@fontsource-variable/crimson-pro/wght.css';
+@import '@fontsource-variable/schibsted-grotesk/wght.css';
+
+@custom-variant dark (&:where(.dark, .dark *));
+/* Aktif saat sidebar desktop diciutkan (atribut dipasang di <html> oleh theme-init.js & store ui). Pakai bersama lg: */
+@custom-variant sidebar-collapsed (&:where([data-sidebar='collapsed'] *));
+
+@theme {
+	--font-sans: 'Schibsted Grotesk Variable', ui-sans-serif, system-ui, sans-serif;
+	--font-display: 'Crimson Pro Variable', ui-serif, Georgia, serif;
+
+	/* Primer: emas (hue 85) */
+	--color-primary-50: oklch(0.979 0.02 90);
+	--color-primary-100: oklch(0.955 0.045 90);
+	--color-primary-200: oklch(0.915 0.085 88);
+	--color-primary-300: oklch(0.864 0.112 87);
+	--color-primary-400: oklch(0.82 0.12 86);
+	--color-primary-500: oklch(0.78 0.12 85);
+	--color-primary-600: oklch(0.66 0.118 82);
+	--color-primary-700: oklch(0.54 0.104 78);
+	--color-primary-800: oklch(0.44 0.085 75);
+	--color-primary-900: oklch(0.36 0.065 72);
+	--color-primary-950: oklch(0.25 0.045 70);
+
+	/* Aksen: terakota (hue 40) */
+	--color-accent-50: oklch(0.975 0.02 50);
+	--color-accent-100: oklch(0.94 0.045 48);
+	--color-accent-200: oklch(0.89 0.08 46);
+	--color-accent-300: oklch(0.82 0.11 44);
+	--color-accent-400: oklch(0.72 0.14 42);
+	--color-accent-500: oklch(0.62 0.14 40);
+	--color-accent-600: oklch(0.55 0.14 40);
+	--color-accent-700: oklch(0.47 0.12 38);
+	--color-accent-800: oklch(0.4 0.1 38);
+	--color-accent-900: oklch(0.33 0.08 38);
+	--color-accent-950: oklch(0.24 0.06 38);
+
+	--radius-card: 10px;
+	--shadow-card: 0 1px 0 oklch(1 0 0 / 0.5) inset, 0 10px 30px -18px oklch(0.3 0.04 70 / 0.35);
+}
+
+/* Warna semantik: berubah otomatis di mode gelap. */
+:root {
+	--page: oklch(0.972 0.014 88);
+	--surface: oklch(0.992 0.008 88);
+	--surface-2: oklch(0.948 0.02 86);
+	--line: oklch(0.86 0.03 84);
+	--fg: oklch(0.2 0.02 70);
+	--muted: oklch(0.45 0.03 75);
+	--primary: oklch(0.5 0.1 76);
+	--primary-fg: oklch(0.98 0.012 88);
+	--primary-soft: oklch(0.93 0.05 88);
+	--primary-soft-fg: oklch(0.38 0.07 74);
+	--accent: oklch(0.55 0.14 40);
+	--accent-fg: oklch(0.99 0.01 60);
+	--ring: oklch(0.6 0.12 80);
+	--gold: oklch(0.78 0.12 85);
+	--gold-fg: oklch(0.22 0.03 70);
+	--rail: oklch(0.22 0.02 70);
+	--rail-fg: oklch(0.9 0.02 85);
+	--glass: oklch(0.992 0.008 88 / 0.78);
+	--c1: oklch(0.72 0.12 85);
+	--c2: oklch(0.55 0.14 40);
+	--c3: oklch(0.58 0.09 150);
+	--c4: oklch(0.7 0.05 75);
+	--c5: oklch(0.42 0.04 70);
+	--ok: oklch(0.45 0.1 150);
+	--warn: oklch(0.5 0.11 70);
+	--bad: oklch(0.5 0.16 28);
+}
+
+.dark {
+	--page: oklch(0.155 0.012 72);
+	--surface: oklch(0.195 0.014 72);
+	--surface-2: oklch(0.24 0.016 74);
+	--line: oklch(0.34 0.03 80);
+	--fg: oklch(0.95 0.012 88);
+	--muted: oklch(0.73 0.028 82);
+	--primary: oklch(0.82 0.12 86);
+	--primary-fg: oklch(0.2 0.03 70);
+	--primary-soft: oklch(0.3 0.045 80);
+	--primary-soft-fg: oklch(0.9 0.08 88);
+	--accent: oklch(0.72 0.14 45);
+	--accent-fg: oklch(0.2 0.04 45);
+	--ring: oklch(0.82 0.12 86);
+	--gold: oklch(0.8 0.12 86);
+	--gold-fg: oklch(0.2 0.03 70);
+	--rail: oklch(0.12 0.01 72);
+	--rail-fg: oklch(0.88 0.03 85);
+	--glass: oklch(0.2 0.014 72 / 0.72);
+	--c1: oklch(0.82 0.12 86);
+	--c2: oklch(0.7 0.14 45);
+	--c3: oklch(0.72 0.1 150);
+	--c4: oklch(0.58 0.05 78);
+	--c5: oklch(0.45 0.03 75);
+	--ok: oklch(0.78 0.11 150);
+	--warn: oklch(0.82 0.12 80);
+	--bad: oklch(0.74 0.14 28);
+}
+
+@theme inline {
+	--color-page: var(--page);
+	--color-surface: var(--surface);
+	--color-surface-2: var(--surface-2);
+	--color-line: var(--line);
+	--color-fg: var(--fg);
+	--color-muted: var(--muted);
+	--color-primary: var(--primary);
+	--color-primary-fg: var(--primary-fg);
+	--color-primary-soft: var(--primary-soft);
+	--color-primary-soft-fg: var(--primary-soft-fg);
+	--color-accent: var(--accent);
+	--color-accent-fg: var(--accent-fg);
+	--color-ring: var(--ring);
+	--color-gold: var(--gold);
+	--color-gold-fg: var(--gold-fg);
+	--color-rail: var(--rail);
+	--color-rail-fg: var(--rail-fg);
+	--color-glass: var(--glass);
+}
+
+@layer base {
+	html {
+		-webkit-text-size-adjust: 100%;
+		text-rendering: optimizeLegibility;
+	}
+	body {
+		@apply bg-page font-sans text-fg antialiased;
+	}
+	h1,
+	h2,
+	h3 {
+		font-family: var(--font-display);
+		letter-spacing: -0.01em;
+	}
+	:focus-visible {
+		outline: 2px solid var(--ring);
+		outline-offset: 2px;
+	}
+	::selection {
+		background: var(--color-primary-300);
+		color: var(--color-primary-950);
+	}
+	[hidden] {
+		display: none !important;
+	}
+}
+
+/* Disembunyikan sebentar saat bahasa tersimpan bukan bahasa bawaan (diatur static/theme-init.js). Ada pengaman: tetap tampil setelah 1,2 dtk. */
+html[data-i18n-pending] body {
+	visibility: hidden;
+	animation: sd-reveal 0s linear 1.2s forwards;
+}
+@keyframes sd-reveal {
+	to {
+		visibility: visible;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}
+
+/* Animasi masuk toast (pengganti transition:fly Svelte). */
+.sd-toast-in {
+	animation: sd-toast-in 200ms ease-out;
+}
+@keyframes sd-toast-in {
+	from {
+		opacity: 0;
+		transform: translateY(16px);
+	}
+}
+
+/* Garis buku tabungan: pola kertas bergaris tipis. */
+.ledger-lines {
+	background-image: repeating-linear-gradient(to bottom, transparent 0 31px, color-mix(in oklab, var(--line) 70%, transparent) 31px 32px);
+}
+.dot-leader {
+	flex: 1 1 auto;
+	min-width: 1rem;
+	border-bottom: 2px dotted color-mix(in oklab, var(--muted) 55%, transparent);
+	transform: translateY(-4px);
+}
+.gold-rule {
+	height: 1px;
+	background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+.photo-tone {
+	transition: filter 0.3s;
+}
+.dark .photo-tone {
+	filter: brightness(0.78) saturate(0.92);
+}
+
+/* Angka tabular Schibsted membuat titik/koma ribuan terlalu lebar: pakai angka proporsional, perataan lewat text-right. */
+.tabular-nums {
+	font-variant-numeric: normal;
+}
+.ledger-lines {
+	background-image: repeating-linear-gradient(to bottom, transparent 0 43px, color-mix(in oklab, var(--line) 80%, transparent) 43px 44px);
+	background-position: 0 6px;
+}

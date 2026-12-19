@@ -1,0 +1,797 @@
+{
+	"auth": {
+		"greeting": "Sign in to the board and staff panel.",
+		"demoNote": "This is a server-free demo: signing in simply opens the sample panel.",
+		"login": {
+			"title": "Sign in",
+			"subtitle": "For the chair, treasurer and counter staff.",
+			"remember": "Remember me",
+			"forgot": "Forgot password?",
+			"submit": "Sign in",
+			"noAccount": "New staff?",
+			"register": "Create an account",
+			"success": "Welcome back."
+		},
+		"register": {
+			"title": "Register staff",
+			"subtitle": "A new account for board members or counter staff.",
+			"position": "Position",
+			"passwordHint": "At least 8 characters.",
+			"agree": "I agree to the cooperative rules",
+			"submit": "Create account",
+			"haveAccount": "Already registered?",
+			"login": "Sign in",
+			"success": "Sample account created."
+		},
+		"forgot": {
+			"title": "Reset password",
+			"subtitle": "Enter your email and we will send a reset link.",
+			"submit": "Send link",
+			"back": "Back to sign in",
+			"sentTitle": "Check your email",
+			"sentText": "If {email} is registered, a reset link has been sent. This is a demo, so no email is actually sent."
+		}
+	},
+	"brand": {
+		"name": "Lumbung Arta",
+		"full": "Lumbung Arta Cooperative"
+	},
+	"meta": {
+		"description": "Lumbung Arta Cooperative, a savings and loan cooperative in Klojen, Malang. Savings, business loans and a yearly surplus share. Book a visit on this site."
+	},
+	"lang": {
+		"short": "EN",
+		"switch": "Switch language to Indonesian",
+		"id": "Indonesian",
+		"en": "English"
+	},
+	"theme": {
+		"toDark": "Switch to dark mode",
+		"toLight": "Switch to light mode"
+	},
+	"a11y": {
+		"skipToContent": "Skip to main content",
+		"toggleSidebar": "Open or close the side menu",
+		"closeMenu": "Close menu",
+		"openMenu": "Open menu",
+		"sidebar": "Side menu",
+		"mainNav": "Main navigation",
+		"breadcrumb": "Breadcrumb",
+		"notifications": "Notifications",
+		"sectionNav": "Page section navigation"
+	},
+	"navbar": {
+		"logout": "Sign out"
+	},
+	"sidebar": {
+		"website": "View website"
+	},
+	"search": {
+		"placeholder": "Search pages or members",
+		"open": "Open search",
+		"page": "Page"
+	},
+	"action": {
+		"save": "Save",
+		"cancel": "Cancel",
+		"close": "Close",
+		"edit": "Edit",
+		"delete": "Delete",
+		"export": "Export",
+		"print": "Print",
+		"back": "Back to website",
+		"details": "Details",
+		"prev": "Previous",
+		"next": "Next"
+	},
+	"confirm": {
+		"deleteTitle": "Delete this record?",
+		"deleteText": "{item} will be removed from the list. This cannot be undone."
+	},
+	"toast": {
+		"created": "New record added.",
+		"updated": "Record updated.",
+		"deleted": "Record deleted.",
+		"exportStarted": "Export is being prepared (demo).",
+		"approved": "Loan approved.",
+		"rejected": "Application rejected."
+	},
+	"validation": {
+		"required": "Required.",
+		"email": "Enter a valid email address.",
+		"phone": "Enter a valid phone number.",
+		"minPassword": "At least {min} characters.",
+		"positive": "Enter a number greater than zero.",
+		"agree": "You need to accept the membership terms.",
+		"pickOne": "Choose one.",
+		"percent": "The split must total 100%."
+	},
+	"form": {
+		"email": "Email",
+		"password": "Password",
+		"showPassword": "Show password",
+		"hidePassword": "Hide password",
+		"fullName": "Full name",
+		"phone": "Mobile number",
+		"address": "Address"
+	},
+	"table": {
+		"search": "Search…",
+		"empty": "No matching records yet.",
+		"showing": "Showing {from}-{to} of {total}",
+		"prev": "Previous page",
+		"next": "Next page",
+		"pagination": "Table pagination",
+		"actions": "Actions",
+		"all": "All"
+	},
+	"error": {
+		"title": "Page not found",
+		"notFound": "404",
+		"description": "The address you opened does not exist on this site.",
+		"home": "Go home"
+	},
+	"days": {
+		"mon": "Mon",
+		"tue": "Tue",
+		"wed": "Wed",
+		"thu": "Thu",
+		"fri": "Fri",
+		"sat": "Sat",
+		"sun": "Sun"
+	},
+	"nav": {
+		"dashboard": "Overview",
+		"anggota": "Members",
+		"simpanan": "Savings",
+		"pinjaman": "Loans & Instalments",
+		"shu": "Surplus Share",
+		"kas": "Cash & Journal"
+	},
+	"pageTitle": {
+		"dashboard": "Overview",
+		"anggota": "Members",
+		"simpanan": "Savings",
+		"pinjaman": "Loans",
+		"shu": "Surplus",
+		"kas": "Cash"
+	},
+	"status": {
+		"active": "Active",
+		"paused": "On leave",
+		"left": "Left",
+		"pending": "Pending",
+		"late": "Overdue",
+		"paid": "Paid off",
+		"rejected": "Rejected",
+		"due": "Not due",
+		"done": "Done",
+		"now": "Now",
+		"next": "Scheduled",
+		"alert": "Needs action"
+	},
+	"job": {
+		"pedagang": "Trader",
+		"guru": "Teacher",
+		"pengrajin": "Craftsperson",
+		"petani": "Farmer",
+		"karyawan": "Employee",
+		"ibu_rumah_tangga": "Homemaker"
+	},
+	"jenis": {
+		"pokok": "Principal",
+		"wajib": "Mandatory",
+		"sukarela": "Voluntary"
+	},
+	"tipe": {
+		"setor": "Deposit",
+		"tarik": "Withdrawal"
+	},
+	"kanal": {
+		"tunai": "Cash",
+		"transfer": "Transfer",
+		"autodebet": "Auto-debit"
+	},
+	"purpose": {
+		"modal_dagang": "Trading capital",
+		"renovasi_kios": "Stall renovation",
+		"biaya_sekolah": "School fees",
+		"alat_usaha": "Equipment",
+		"bibit_pupuk": "Seed and fertiliser",
+		"kebutuhan_mendesak": "Urgent need"
+	},
+	"akun": {
+		"kas_loket": "Counter cash",
+		"simpanan": "Member savings",
+		"pinjaman": "Member loans",
+		"jasa_pinjaman": "Loan service income",
+		"biaya_operasional": "Operating costs",
+		"biaya_gaji": "Staff pay",
+		"bazar": "Member bazaar"
+	},
+	"arah": {
+		"in": "In",
+		"out": "Out"
+	},
+	"unit": {
+		"jt": "m",
+		"orang": "people",
+		"pinjaman": "loans"
+	},
+	"dash": {
+		"kpi": {
+			"cash": "Cash balance",
+			"savings": "Total savings",
+			"loans": "Loans outstanding",
+			"arrears": "Arrears",
+			"spark": "14-day trend: {label}"
+		},
+		"vsPrev": "vs last month",
+		"agenda": {
+			"title": "Tuesday, 1 December",
+			"items": [
+				{
+					"time": "08.00",
+					"title": "Counter opens, opening cash reconciled",
+					"who": "Dewi",
+					"state": "done"
+				},
+				{
+					"time": "08.45",
+					"title": "Deposit from Mrs. Marsiti, Klojen market",
+					"who": "Rp 450,000",
+					"state": "done"
+				},
+				{
+					"time": "09.30",
+					"title": "Site visit to Mr. Anwar, Sukun",
+					"who": "Rizal",
+					"state": "done"
+				},
+				{
+					"time": "10.15",
+					"title": "Application Rp 12,000,000, Mrs. Wiwik",
+					"who": "PJM-0034",
+					"state": "now"
+				},
+				{
+					"time": "11.00",
+					"title": "Pay-out of loan PJM-0031",
+					"who": "Slamet",
+					"state": "next"
+				},
+				{
+					"time": "13.00",
+					"title": "Board meeting: annual meeting prep",
+					"who": "Meeting room",
+					"state": "next"
+				},
+				{
+					"time": "14.00",
+					"title": "Instalments due, 6 members",
+					"who": "Rp 7,350,000",
+					"state": "alert"
+				},
+				{
+					"time": "15.30",
+					"title": "Close cash and daily journal",
+					"who": "Slamet",
+					"state": "next"
+				}
+			]
+		},
+		"gauge": {
+			"title": "December savings target",
+			"of": "of Rp 400m",
+			"aria": "December savings target progress: 79 percent"
+		},
+		"week": {
+			"title": "Deposits and withdrawals",
+			"in": "In",
+			"out": "Out",
+			"aria": "Bar chart of deposits and withdrawals for the last seven days",
+			"unit": "Rp million",
+			"closed": "closed",
+			"nov": "Nov",
+			"dec": "Dec"
+		},
+		"mix": {
+			"title": "Savings mix",
+			"center": "Total",
+			"aria": "Donut chart of principal, mandatory and voluntary savings"
+		},
+		"region": {
+			"title": "Members by area"
+		},
+		"heat": {
+			"title": "Counter rush hours",
+			"aria": "Heatmap of transactions by day and hour",
+			"unit": "transactions"
+		}
+	},
+	"strip": {
+		"status": "Member status",
+		"joined": "Joined, 6 months",
+		"jobs": "Occupation",
+		"byType": "Balance by type",
+		"month": "This month",
+		"top": "Top balances",
+		"pipeline": "Loan pipeline",
+		"arrears": "Arrears",
+		"purposeMix": "Loan purposes",
+		"split": "Surplus split",
+		"avg": "Average per member",
+		"paidOut": "Paid out to members",
+		"avgOf": "average",
+		"topShu": "Largest shares",
+		"balance": "Cash balance",
+		"flow": "30-day flow",
+		"byAccount": "By account",
+		"in": "In",
+		"out": "Out",
+		"members": "members",
+		"cases": "cases"
+	},
+	"landing": {
+		"nav": {
+			"tour": "Office tour",
+			"tarif": "Rates",
+			"team": "Team",
+			"notes": "Member notes",
+			"visit": "Visit",
+			"faq": "FAQ",
+			"book": "Book a visit",
+			"login": "Staff login",
+			"menu": "Site menu"
+		},
+		"hero": {
+			"title": "Lumbung Arta Cooperative: save together, borrow fairly, share the surplus.",
+			"lead": "A savings and loan cooperative in Klojen, Malang, owned by its members since 2009. Walk around our office plan first, then drop by or book a visit.",
+			"cta1": "Book a visit",
+			"cta2": "See the rates",
+			"stage": "Isometric plan of the Lumbung Arta office with five areas: savings counter, loan desk, meeting room, member shelf and bazaar.",
+			"pick": "Touch the markers A to E on the plan",
+			"areaList": "Office areas",
+			"open": "Open area {name}",
+			"photoOf": "Area photo"
+		},
+		"areas": {
+			"items": [
+				{
+					"name": "Savings Counter",
+					"short": "Deposit and withdraw",
+					"text": "Deposit and withdraw at a counter that opens at 08.00. Your passbook is printed on the spot and the balance is read out to you.",
+					"facts": [
+						"Principal savings Rp 100,000, once for life",
+						"Mandatory savings Rp 50,000 per month",
+						"Voluntary deposits from Rp 20,000"
+					],
+					"caption": "The counter clerk logging the morning deposits.",
+					"alt": "Clerk writing behind a glass-fronted counter"
+				},
+				{
+					"name": "Loan Desk",
+					"short": "Apply and site visit",
+					"text": "Applications are talked through with an officer, not buried in forms. We visit your place of business and decide within three working days.",
+					"facts": [
+						"Flat service fee 1.2% per month",
+						"Limits from Rp 2,000,000 to Rp 50,000,000",
+						"Terms of 6 to 36 months, early payoff without penalty"
+					],
+					"caption": "Paperwork, coffee and a handshake at the loan desk.",
+					"alt": "A handshake over a wooden table with a laptop and notebook"
+				},
+				{
+					"name": "Members Meeting Room",
+					"short": "Annual meeting in March",
+					"text": "Every March all members sit here for the Annual Member Meeting: the report is read, the surplus shared and the board elected. One member, one vote.",
+					"facts": [
+						"Annual meeting every March",
+						"One member, one vote",
+						"Surplus shared by savings and activity"
+					],
+					"caption": "Board and members closing the monthly meeting.",
+					"alt": "Hands meeting in a fist bump over a meeting table"
+				},
+				{
+					"name": "Member Shelf",
+					"short": "Consignment",
+					"text": "The back wall shelf holds members' goods: tempeh chips, chili paste, hand-drawn batik, roasted coffee. Consignment with no cut for the first three months.",
+					"facts": [
+						"Consignment for members only",
+						"No cut for the first three months",
+						"Then a 10% cut"
+					],
+					"caption": "Mr. Anwar sorting plantains for the shelf.",
+					"alt": "A trader sorting bananas at his stall"
+				},
+				{
+					"name": "Saturday Bazaar",
+					"short": "The porch turns market",
+					"text": "Every Saturday morning our porch becomes a small market. Members run the stalls and anyone may shop. Grab a snack while you wait in line.",
+					"facts": [
+						"Saturday 07.00 to 12.00",
+						"Free stalls for members",
+						"Open to the public"
+					],
+					"caption": "The members' bazaar every Saturday morning.",
+					"alt": "A bazaar stall with assorted handicrafts"
+				}
+			]
+		},
+		"tour": {
+			"title": "Around the office, area by area",
+			"map": "Position on the plan",
+			"area": "Area",
+			"seeMap": "See on plan"
+		},
+		"tarif": {
+			"title": "Rate board",
+			"lead": "Every figure can also be read at the counter, with no hidden charges.",
+			"tabs": {
+				"simpanan": "Savings",
+				"pinjaman": "Loans",
+				"layanan": "Services"
+			},
+			"tabsLabel": "Rate categories",
+			"simpanan": [
+				{
+					"name": "Principal Savings",
+					"price": "Rp 100,000 once"
+				},
+				{
+					"name": "Mandatory Savings",
+					"price": "Rp 50,000 per month"
+				},
+				{
+					"name": "Daily Voluntary Savings",
+					"price": "from Rp 20,000, withdraw anytime"
+				},
+				{
+					"name": "12-Month Term Savings",
+					"price": "5.5% per year"
+				},
+				{
+					"name": "Education Savings",
+					"price": "Rp 100,000 per month, paid out in July"
+				}
+			],
+			"pinjaman": [
+				{
+					"name": "Trading Capital Loan",
+					"price": "1.2% per month, Rp 2m to 25m"
+				},
+				{
+					"name": "Equipment Loan",
+					"price": "1.1% per month, up to Rp 50m"
+				},
+				{
+					"name": "Planting Season Loan",
+					"price": "1.0% per month, 6-month term"
+				},
+				{
+					"name": "School Fees Loan",
+					"price": "0.9% per month, 12-month term"
+				},
+				{
+					"name": "Emergency Loan",
+					"price": "1.5% per month, paid out in one day"
+				}
+			],
+			"layanan": [
+				{
+					"name": "New passbook",
+					"price": "free, Rp 10,000 if lost"
+				},
+				{
+					"name": "Membership letter",
+					"price": "Rp 5,000"
+				},
+				{
+					"name": "Business chat with the board",
+					"price": "free, every Thursday"
+				},
+				{
+					"name": "Saturday bazaar stall",
+					"price": "free for members, Rp 25,000 public"
+				},
+				{
+					"name": "Member shelf consignment",
+					"price": "10% cut after 3 months"
+				}
+			],
+			"syarat": {
+				"title": "To become a member",
+				"items": [
+					{
+						"name": "Copy of ID card and family card"
+					},
+					{
+						"name": "Principal deposit of Rp 100,000, paid once"
+					},
+					{
+						"name": "Living or running a business in Greater Malang"
+					},
+					{
+						"name": "Visit the office in person, about 20 minutes"
+					}
+				]
+			},
+			"footnote": "No monthly admin fee and no account closing fee.",
+			"calc": {
+				"title": "Work out the instalment",
+				"amount": "Amount needed",
+				"term": "Repayment term",
+				"months": "{n} months",
+				"perMonth": "Instalment per month",
+				"fee": "Total service fee",
+				"note": "An estimate at a flat 1.2% per month. The final figure comes after the site visit."
+			}
+		},
+		"team": {
+			"title": "The people you will meet",
+			"lead": "Elected by members every three years. This is the duty roster.",
+			"items": [
+				{
+					"name": "Hj. Siti Mardiyah",
+					"role": "Chair",
+					"hours": "Mon and Thu, 09.00 to 14.00"
+				},
+				{
+					"name": "Slamet Riyadi",
+					"role": "Treasurer",
+					"hours": "Every working day"
+				},
+				{
+					"name": "Dewi Anggraini",
+					"role": "Counter clerk",
+					"hours": "Monday to Saturday"
+				},
+				{
+					"name": "Rizal Pramudya",
+					"role": "Loan and site-visit officer",
+					"hours": "Tuesday to Saturday"
+				},
+				{
+					"name": "Nur Aini",
+					"role": "Secretary and member records",
+					"hours": "Monday to Friday"
+				}
+			]
+		},
+		"notes": {
+			"title": "Notes from members",
+			"pick": "Choose a note",
+			"items": [
+				{
+					"name": "Mrs. Marsiti",
+					"who": "Vegetable seller, Klojen market",
+					"quote": "My cart axle snapped on a Monday. By Wednesday the Rp 6 million loan was paid out and by Saturday I was pushing a new cart. The instalments are written plainly, no extras later."
+				},
+				{
+					"name": "Mr. Hariyanto",
+					"who": "Primary school teacher, Sukun",
+					"quote": "I put in one hundred thousand a month for my child's schooling. Last July it paid out right for re-enrolment, with no borrowing from anyone."
+				},
+				{
+					"name": "Lilik",
+					"who": "Rattan bag maker, Blimbing",
+					"quote": "My bags sat on the back shelf with no cut for the first three months. That is where I met the regular buyers who now order by chat."
+				},
+				{
+					"name": "Mr. Samsul",
+					"who": "Retiree, Kedungkandang",
+					"quote": "Every March I attend the annual meeting, and not only for the surplus. The report is read to the last figure and you may ask anything."
+				}
+			]
+		},
+		"visit": {
+			"title": "Come to Jl. Kawi, or book first",
+			"hoursTitle": "Opening hours",
+			"hours": [
+				{
+					"d": "Monday to Thursday",
+					"h": "08.00 to 15.30"
+				},
+				{
+					"d": "Friday",
+					"h": "08.00 to 15.00"
+				},
+				{
+					"d": "Saturday (bazaar from 07.00)",
+					"h": "08.00 to 12.00"
+				},
+				{
+					"d": "Sunday and public holidays",
+					"h": "closed"
+				}
+			],
+			"address": "Jl. Kawi No. 18, Klojen, Malang 65111",
+			"phone": "0821-3300-1818",
+			"map": {
+				"label": "Simple map of the office: Jl. Kawi, near Klojen market and the town square",
+				"pin": "Our office",
+				"market": "Klojen market",
+				"square": "Town square",
+				"river": "Brantas river",
+				"park": "Motorbike parking in the yard"
+			},
+			"wa": "Ask on WhatsApp",
+			"waTitle": "WhatsApp (demo)",
+			"waText": "This is a sample site, so this button does not open any app. On a live site it opens a chat with the officer.",
+			"form": {
+				"title": "Visit booking",
+				"name": "Your name",
+				"phone": "Mobile number",
+				"purpose": "Purpose",
+				"day": "Day",
+				"time": "Time",
+				"submit": "Send booking",
+				"doneTitle": "Booking noted (demo)",
+				"doneText": "Thank you, {name}. We will expect you on {day} at {time}. This is a sample site, so no message is actually sent.",
+				"toast": "Visit booking noted.",
+				"purposes": [
+					"Become a member",
+					"Apply for a loan",
+					"Deposit or withdraw",
+					"Consign a product",
+					"Something else"
+				],
+				"days": [
+					"Monday",
+					"Tuesday",
+					"Wednesday",
+					"Thursday",
+					"Friday",
+					"Saturday"
+				],
+				"times": [
+					"09.00",
+					"10.00",
+					"11.00",
+					"13.00",
+					"14.00"
+				]
+			}
+		},
+		"faq": {
+			"title": "Often asked",
+			"items": [
+				{
+					"q": "What does it cost to join?",
+					"a": "A one-time principal deposit of Rp 100,000, then mandatory savings of Rp 50,000 a month. Bring your ID and one passport photo. The money stays yours and is recorded in your passbook."
+				},
+				{
+					"q": "Is my money safe?",
+					"a": "We are a legally registered cooperative, watched by three supervisors, and the accounts are audited and read out at the March meeting. You may ask for a copy."
+				},
+				{
+					"q": "How fast is a loan paid out?",
+					"a": "Within three working days of the site visit. An emergency loan can be paid out the same day if the papers are complete."
+				},
+				{
+					"q": "Can I pay off early?",
+					"a": "Any time, with no penalty. The service fee runs only up to the current month."
+				},
+				{
+					"q": "What if I am late on an instalment?",
+					"a": "Tell the officer before the due date. The late fee is 0.1% of the instalment per day, and it can be reconsidered after a mishap."
+				},
+				{
+					"q": "What is the surplus share and when is it paid?",
+					"a": "The surplus is the cooperative's profit shared with members after the March meeting, by the size of your savings and how much you use our services."
+				}
+			]
+		},
+		"footer": {
+			"about": "A member-owned savings and loan cooperative, founded 2009 in Klojen, Malang.",
+			"contact": "Contact",
+			"hours": "Hours",
+			"social": "Social",
+			"social1": "Instagram @lumbungarta.mlg",
+			"social2": "Facebook Lumbung Arta Cooperative",
+			"staff": "Staff login",
+			"credit": "Template by SumberDev",
+			"rights": "All data on this site is sample data."
+		}
+	},
+	"anggota": {
+		"add": "Add member",
+		"edit": "Edit member",
+		"search": "Search name, number, area",
+		"filterStatus": "Filter by status",
+		"allStatus": "All statuses",
+		"filterWilayah": "Filter by area",
+		"allWilayah": "All areas",
+		"col": {
+			"id": "Member no.",
+			"name": "Name",
+			"wilayah": "Area",
+			"job": "Occupation",
+			"joined": "Joined",
+			"status": "Status",
+			"saldo": "Total savings"
+		}
+	},
+	"simpanan": {
+		"add": "Record transaction",
+		"edit": "Edit transaction",
+		"search": "Search number or member",
+		"filterJenis": "Filter by savings type",
+		"allJenis": "All types",
+		"tab": {
+			"mutasi": "Transactions",
+			"saldo": "Member balances"
+		},
+		"col": {
+			"id": "Transaction no.",
+			"date": "Date",
+			"member": "Member",
+			"jenis": "Type",
+			"tipe": "Kind",
+			"kanal": "Channel",
+			"jumlah": "Amount",
+			"saldo": "Balance"
+		}
+	},
+	"pinjaman": {
+		"add": "New loan application",
+		"edit": "Edit loan",
+		"search": "Search number or member",
+		"filterStatus": "Filter by loan status",
+		"allStatus": "All statuses",
+		"purpose": "Loan purpose",
+		"rate": "Service fee per month (%)",
+		"estimate": "Instalment per month",
+		"monthsShort": "mo",
+		"approve": "Approve",
+		"reject": "Reject",
+		"schedule": "Instalment schedule",
+		"sched": {
+			"no": "No.",
+			"due": "Due date",
+			"total": "Instalment"
+		},
+		"col": {
+			"id": "Loan no.",
+			"member": "Member",
+			"plafon": "Amount",
+			"tenor": "Term and fee",
+			"angsuran": "Instalment",
+			"progress": "Paid",
+			"status": "Status"
+		}
+	},
+	"shu": {
+		"params": "Set the split",
+		"search": "Search member",
+		"pool": "Surplus to distribute (Rp)",
+		"part": {
+			"cadangan": "Reserve",
+			"jasaSimpanan": "Savings share",
+			"jasaPinjaman": "Loan share",
+			"lain": "Board and training"
+		},
+		"col": {
+			"simpanan": "Savings",
+			"bunga": "Fees paid",
+			"jasaSimpanan": "Savings share",
+			"jasaPinjaman": "Loan share",
+			"total": "Surplus received"
+		}
+	},
+	"kas": {
+		"add": "Add entry",
+		"edit": "Edit entry",
+		"search": "Search description or number",
+		"pending": "n/a",
+		"col": {
+			"date": "Date",
+			"uraian": "Description",
+			"akun": "Account",
+			"arah": "Direction",
+			"jumlah": "Amount",
+			"saldo": "Balance"
+		}
+	}
+}

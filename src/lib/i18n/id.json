@@ -1,0 +1,797 @@
+{
+	"auth": {
+		"greeting": "Masuk ke panel pengurus dan petugas.",
+		"demoNote": "Ini demo tanpa server: tombol masuk langsung membuka panel contoh.",
+		"login": {
+			"title": "Masuk panel",
+			"subtitle": "Untuk ketua, bendahara, dan petugas loket.",
+			"remember": "Ingat saya",
+			"forgot": "Lupa kata sandi?",
+			"submit": "Masuk",
+			"noAccount": "Petugas baru?",
+			"register": "Daftarkan akun",
+			"success": "Selamat datang kembali."
+		},
+		"register": {
+			"title": "Daftarkan petugas",
+			"subtitle": "Akun baru untuk pengurus atau petugas loket.",
+			"position": "Jabatan",
+			"passwordHint": "Minimal 8 karakter.",
+			"agree": "Saya setuju dengan tata tertib koperasi",
+			"submit": "Buat akun",
+			"haveAccount": "Sudah punya akun?",
+			"login": "Masuk",
+			"success": "Akun contoh dibuat."
+		},
+		"forgot": {
+			"title": "Atur ulang kata sandi",
+			"subtitle": "Masukkan email, kami kirim tautan untuk mengatur ulang.",
+			"submit": "Kirim tautan",
+			"back": "Kembali ke halaman masuk",
+			"sentTitle": "Cek email Anda",
+			"sentText": "Jika {email} terdaftar, tautan pengaturan ulang sudah dikirim. Ini demo, jadi tidak ada email yang terkirim."
+		}
+	},
+	"brand": {
+		"name": "Lumbung Arta",
+		"full": "Koperasi Lumbung Arta"
+	},
+	"meta": {
+		"description": "Koperasi Lumbung Arta, koperasi simpan pinjam di Klojen, Kota Malang. Simpanan, pinjaman usaha, dan SHU yang dibagi tiap tahun. Buat janji kunjungan lewat situs ini."
+	},
+	"lang": {
+		"short": "ID",
+		"switch": "Ganti bahasa ke English",
+		"id": "Bahasa Indonesia",
+		"en": "English"
+	},
+	"theme": {
+		"toDark": "Aktifkan mode gelap",
+		"toLight": "Aktifkan mode terang"
+	},
+	"a11y": {
+		"skipToContent": "Lewati ke konten utama",
+		"toggleSidebar": "Buka atau tutup menu samping",
+		"closeMenu": "Tutup menu",
+		"openMenu": "Buka menu",
+		"sidebar": "Menu samping",
+		"mainNav": "Navigasi utama",
+		"breadcrumb": "Jejak halaman",
+		"notifications": "Notifikasi",
+		"sectionNav": "Navigasi bagian halaman"
+	},
+	"navbar": {
+		"logout": "Keluar"
+	},
+	"sidebar": {
+		"website": "Lihat situs"
+	},
+	"search": {
+		"placeholder": "Cari halaman atau anggota",
+		"open": "Buka pencarian",
+		"page": "Halaman"
+	},
+	"action": {
+		"save": "Simpan",
+		"cancel": "Batal",
+		"close": "Tutup",
+		"edit": "Ubah",
+		"delete": "Hapus",
+		"export": "Ekspor",
+		"print": "Cetak",
+		"back": "Kembali ke situs",
+		"details": "Rincian",
+		"prev": "Sebelumnya",
+		"next": "Berikutnya"
+	},
+	"confirm": {
+		"deleteTitle": "Hapus data ini?",
+		"deleteText": "Data {item} akan dihapus dari daftar. Tindakan ini tidak dapat dibatalkan."
+	},
+	"toast": {
+		"created": "Data baru berhasil ditambahkan.",
+		"updated": "Data berhasil diperbarui.",
+		"deleted": "Data berhasil dihapus.",
+		"exportStarted": "Ekspor sedang disiapkan (demo).",
+		"approved": "Pinjaman disetujui.",
+		"rejected": "Pengajuan ditolak."
+	},
+	"validation": {
+		"required": "Wajib diisi.",
+		"email": "Masukkan alamat email yang valid.",
+		"phone": "Masukkan nomor telepon yang valid.",
+		"minPassword": "Minimal {min} karakter.",
+		"positive": "Masukkan angka lebih dari nol.",
+		"agree": "Anda perlu menyetujui syarat keanggotaan.",
+		"pickOne": "Pilih salah satu.",
+		"percent": "Total pembagian harus 100%."
+	},
+	"form": {
+		"email": "Email",
+		"password": "Kata sandi",
+		"showPassword": "Tampilkan kata sandi",
+		"hidePassword": "Sembunyikan kata sandi",
+		"fullName": "Nama lengkap",
+		"phone": "Nomor HP",
+		"address": "Alamat"
+	},
+	"table": {
+		"search": "Cari…",
+		"empty": "Belum ada data yang cocok.",
+		"showing": "Menampilkan {from}-{to} dari {total}",
+		"prev": "Halaman sebelumnya",
+		"next": "Halaman berikutnya",
+		"pagination": "Navigasi halaman tabel",
+		"actions": "Aksi",
+		"all": "Semua"
+	},
+	"error": {
+		"title": "Halaman tidak ditemukan",
+		"notFound": "404",
+		"description": "Alamat yang Anda buka tidak ada di situs ini.",
+		"home": "Ke beranda"
+	},
+	"days": {
+		"mon": "Sen",
+		"tue": "Sel",
+		"wed": "Rab",
+		"thu": "Kam",
+		"fri": "Jum",
+		"sat": "Sab",
+		"sun": "Min"
+	},
+	"nav": {
+		"dashboard": "Beranda",
+		"anggota": "Anggota",
+		"simpanan": "Simpanan",
+		"pinjaman": "Pinjaman & Angsuran",
+		"shu": "Perhitungan SHU",
+		"kas": "Kas & Jurnal"
+	},
+	"pageTitle": {
+		"dashboard": "Beranda",
+		"anggota": "Anggota",
+		"simpanan": "Simpanan",
+		"pinjaman": "Pinjaman",
+		"shu": "SHU",
+		"kas": "Kas"
+	},
+	"status": {
+		"active": "Aktif",
+		"paused": "Cuti",
+		"left": "Keluar",
+		"pending": "Diajukan",
+		"late": "Menunggak",
+		"paid": "Lunas",
+		"rejected": "Ditolak",
+		"due": "Belum jatuh tempo",
+		"done": "Selesai",
+		"now": "Berlangsung",
+		"next": "Terjadwal",
+		"alert": "Perlu tindak"
+	},
+	"job": {
+		"pedagang": "Pedagang",
+		"guru": "Guru",
+		"pengrajin": "Pengrajin",
+		"petani": "Petani",
+		"karyawan": "Karyawan",
+		"ibu_rumah_tangga": "Ibu rumah tangga"
+	},
+	"jenis": {
+		"pokok": "Pokok",
+		"wajib": "Wajib",
+		"sukarela": "Sukarela"
+	},
+	"tipe": {
+		"setor": "Setoran",
+		"tarik": "Penarikan"
+	},
+	"kanal": {
+		"tunai": "Tunai",
+		"transfer": "Transfer",
+		"autodebet": "Autodebet"
+	},
+	"purpose": {
+		"modal_dagang": "Modal dagang",
+		"renovasi_kios": "Renovasi kios",
+		"biaya_sekolah": "Biaya sekolah",
+		"alat_usaha": "Alat usaha",
+		"bibit_pupuk": "Bibit dan pupuk",
+		"kebutuhan_mendesak": "Kebutuhan mendesak"
+	},
+	"akun": {
+		"kas_loket": "Kas loket",
+		"simpanan": "Simpanan anggota",
+		"pinjaman": "Pinjaman anggota",
+		"jasa_pinjaman": "Jasa pinjaman",
+		"biaya_operasional": "Biaya operasional",
+		"biaya_gaji": "Gaji staf",
+		"bazar": "Bazar anggota"
+	},
+	"arah": {
+		"in": "Masuk",
+		"out": "Keluar"
+	},
+	"unit": {
+		"jt": "jt",
+		"orang": "orang",
+		"pinjaman": "pinjaman"
+	},
+	"dash": {
+		"kpi": {
+			"cash": "Saldo kas",
+			"savings": "Total simpanan",
+			"loans": "Pinjaman beredar",
+			"arrears": "Tunggakan",
+			"spark": "Tren 14 hari: {label}"
+		},
+		"vsPrev": "vs bulan lalu",
+		"agenda": {
+			"title": "Selasa, 1 Desember",
+			"items": [
+				{
+					"time": "08.00",
+					"title": "Loket buka, kas awal dicocokkan",
+					"who": "Dewi",
+					"state": "done"
+				},
+				{
+					"time": "08.45",
+					"title": "Setoran Bu Marsiti, Pasar Klojen",
+					"who": "Rp 450.000",
+					"state": "done"
+				},
+				{
+					"time": "09.30",
+					"title": "Survei usaha Pak Anwar, Sukun",
+					"who": "Rizal",
+					"state": "done"
+				},
+				{
+					"time": "10.15",
+					"title": "Pengajuan Rp 12.000.000, Bu Wiwik",
+					"who": "PJM-0034",
+					"state": "now"
+				},
+				{
+					"time": "11.00",
+					"title": "Pencairan pinjaman PJM-0031",
+					"who": "Slamet",
+					"state": "next"
+				},
+				{
+					"time": "13.00",
+					"title": "Rapat pengurus: persiapan RAT",
+					"who": "Ruang rapat",
+					"state": "next"
+				},
+				{
+					"time": "14.00",
+					"title": "Angsuran jatuh tempo, 6 anggota",
+					"who": "Rp 7.350.000",
+					"state": "alert"
+				},
+				{
+					"time": "15.30",
+					"title": "Tutup kas dan jurnal harian",
+					"who": "Slamet",
+					"state": "next"
+				}
+			]
+		},
+		"gauge": {
+			"title": "Target simpanan Desember",
+			"of": "dari Rp 400 jt",
+			"aria": "Capaian target simpanan Desember: 79 persen"
+		},
+		"week": {
+			"title": "Setoran dan penarikan",
+			"in": "Setor",
+			"out": "Tarik",
+			"aria": "Grafik batang setoran dan penarikan tujuh hari terakhir",
+			"unit": "Rp juta",
+			"closed": "tutup",
+			"nov": "Nov",
+			"dec": "Des"
+		},
+		"mix": {
+			"title": "Isi simpanan",
+			"center": "Total",
+			"aria": "Donat komposisi simpanan pokok, wajib, dan sukarela"
+		},
+		"region": {
+			"title": "Anggota per wilayah"
+		},
+		"heat": {
+			"title": "Jam sibuk loket",
+			"aria": "Peta panas jumlah transaksi per hari dan jam",
+			"unit": "transaksi"
+		}
+	},
+	"strip": {
+		"status": "Status anggota",
+		"joined": "Bergabung 6 bulan",
+		"jobs": "Pekerjaan",
+		"byType": "Saldo per jenis",
+		"month": "Bulan ini",
+		"top": "Saldo tertinggi",
+		"pipeline": "Alur pinjaman",
+		"arrears": "Tunggakan",
+		"purposeMix": "Tujuan pinjaman",
+		"split": "Pembagian SHU",
+		"avg": "Rata-rata per anggota",
+		"paidOut": "Dibagikan ke anggota",
+		"avgOf": "rata-rata",
+		"topShu": "SHU terbesar",
+		"balance": "Saldo kas",
+		"flow": "Arus 30 hari",
+		"byAccount": "Per akun",
+		"in": "Masuk",
+		"out": "Keluar",
+		"members": "anggota",
+		"cases": "kasus"
+	},
+	"landing": {
+		"nav": {
+			"tour": "Keliling kantor",
+			"tarif": "Tarif",
+			"team": "Pengurus",
+			"notes": "Catatan anggota",
+			"visit": "Lokasi",
+			"faq": "Tanya jawab",
+			"book": "Buat janji",
+			"login": "Masuk staf",
+			"menu": "Menu situs"
+		},
+		"hero": {
+			"title": "Koperasi Lumbung Arta: simpan bareng, pinjam sewajarnya, untung dibagi.",
+			"lead": "Koperasi simpan pinjam di Klojen, Kota Malang, milik anggotanya sejak 2009. Jalan-jalan dulu di denah kantor kami, lalu datang atau buat janji.",
+			"cta1": "Buat janji kunjungan",
+			"cta2": "Lihat tarif",
+			"stage": "Denah isometrik kantor Koperasi Lumbung Arta dengan lima area: loket simpanan, meja pinjaman, ruang rapat, pojok usaha anggota, dan bazar.",
+			"pick": "Sentuh penanda A sampai E di denah",
+			"areaList": "Daftar area kantor",
+			"open": "Buka area {name}",
+			"photoOf": "Foto area"
+		},
+		"areas": {
+			"items": [
+				{
+					"name": "Loket Simpanan",
+					"short": "Setor dan tarik",
+					"text": "Setor dan tarik di loket yang buka sejak pukul 08.00. Buku tabungan dicetak saat itu juga, saldo dibacakan di depan Anda.",
+					"facts": [
+						"Simpanan pokok Rp 100.000, sekali seumur keanggotaan",
+						"Simpanan wajib Rp 50.000 per bulan",
+						"Setoran sukarela mulai Rp 20.000"
+					],
+					"caption": "Petugas loket mencatat setoran pagi.",
+					"alt": "Petugas menulis di balik meja loket dengan etalase kaca"
+				},
+				{
+					"name": "Meja Pinjaman",
+					"short": "Ajukan dan survei",
+					"text": "Pengajuan dibahas langsung dengan petugas, bukan lewat formulir berlapis. Kami datang ke tempat usaha Anda, keputusan keluar paling lama tiga hari kerja.",
+					"facts": [
+						"Jasa flat 1,2% per bulan",
+						"Plafon Rp 2.000.000 sampai Rp 50.000.000",
+						"Tenor 6 sampai 36 bulan, pelunasan dipercepat tanpa denda"
+					],
+					"caption": "Berkas, kopi, dan jabat tangan di meja pinjaman.",
+					"alt": "Jabat tangan di atas meja kayu dengan laptop dan buku catatan"
+				},
+				{
+					"name": "Ruang Rapat Anggota",
+					"short": "RAT tiap Maret",
+					"text": "Tiap Maret seluruh anggota duduk di sini untuk Rapat Anggota Tahunan: laporan dibacakan, SHU dibagi, pengurus dipilih. Satu anggota, satu suara.",
+					"facts": [
+						"RAT setiap Maret",
+						"Satu anggota, satu suara",
+						"SHU dibagi menurut simpanan dan transaksi"
+					],
+					"caption": "Pengurus dan anggota menutup rapat bulanan.",
+					"alt": "Tangan-tangan saling beradu kepal di atas meja rapat"
+				},
+				{
+					"name": "Pojok Usaha Anggota",
+					"short": "Titip jual",
+					"text": "Rak di dinding belakang berisi dagangan anggota: keripik tempe, sambal, kain batik tulis, kopi sangrai. Titip jual tanpa potongan selama tiga bulan pertama.",
+					"facts": [
+						"Titip jual khusus anggota",
+						"Bebas potongan tiga bulan pertama",
+						"Setelah itu potongan 10%"
+					],
+					"caption": "Pak Anwar memilah pisang kepok untuk dititip.",
+					"alt": "Pedagang memilah pisang di lapaknya"
+				},
+				{
+					"name": "Bazar Sabtu",
+					"short": "Teras jadi pasar",
+					"text": "Tiap Sabtu pagi teras kami jadi pasar kecil. Anggota membuka lapak, siapa pun boleh belanja. Sambil menunggu antrean, silakan jajan.",
+					"facts": [
+						"Sabtu 07.00 sampai 12.00",
+						"Lapak gratis untuk anggota",
+						"Terbuka untuk umum"
+					],
+					"caption": "Bazar anggota setiap Sabtu pagi.",
+					"alt": "Lapak bazar dengan aneka kerajinan tangan"
+				}
+			]
+		},
+		"tour": {
+			"title": "Keliling kantor, area demi area",
+			"map": "Posisi di denah",
+			"area": "Area",
+			"seeMap": "Lihat di denah"
+		},
+		"tarif": {
+			"title": "Papan tarif",
+			"lead": "Semua angka bisa dibaca di loket, tanpa biaya yang disembunyikan.",
+			"tabs": {
+				"simpanan": "Simpanan",
+				"pinjaman": "Pinjaman",
+				"layanan": "Layanan"
+			},
+			"tabsLabel": "Kategori tarif",
+			"simpanan": [
+				{
+					"name": "Simpanan Pokok",
+					"price": "Rp 100.000 sekali"
+				},
+				{
+					"name": "Simpanan Wajib",
+					"price": "Rp 50.000 per bulan"
+				},
+				{
+					"name": "Simpanan Sukarela Harian",
+					"price": "mulai Rp 20.000, bebas tarik"
+				},
+				{
+					"name": "Simpanan Berjangka 12 Bulan",
+					"price": "jasa 5,5% per tahun"
+				},
+				{
+					"name": "Tabungan Pendidikan",
+					"price": "Rp 100.000 per bulan, cair Juli"
+				}
+			],
+			"pinjaman": [
+				{
+					"name": "Pinjaman Modal Dagang",
+					"price": "1,2% per bulan, Rp 2 jt sampai 25 jt"
+				},
+				{
+					"name": "Pinjaman Alat Usaha",
+					"price": "1,1% per bulan, sampai Rp 50 jt"
+				},
+				{
+					"name": "Pinjaman Musim Tanam",
+					"price": "1,0% per bulan, tenor 6 bulan"
+				},
+				{
+					"name": "Pinjaman Biaya Sekolah",
+					"price": "0,9% per bulan, tenor 12 bulan"
+				},
+				{
+					"name": "Pinjaman Darurat",
+					"price": "1,5% per bulan, cair satu hari"
+				}
+			],
+			"layanan": [
+				{
+					"name": "Cetak buku tabungan baru",
+					"price": "gratis, ganti hilang Rp 10.000"
+				},
+				{
+					"name": "Surat keterangan anggota",
+					"price": "Rp 5.000"
+				},
+				{
+					"name": "Konsultasi usaha dengan pengurus",
+					"price": "gratis, tiap Kamis"
+				},
+				{
+					"name": "Lapak Bazar Sabtu",
+					"price": "gratis anggota, Rp 25.000 umum"
+				},
+				{
+					"name": "Titip jual di Pojok Usaha",
+					"price": "potongan 10% setelah 3 bulan"
+				}
+			],
+			"syarat": {
+				"title": "Syarat jadi anggota",
+				"items": [
+					{
+						"name": "Fotokopi KTP dan Kartu Keluarga"
+					},
+					{
+						"name": "Simpanan pokok Rp 100.000, dibayar sekali"
+					},
+					{
+						"name": "Tinggal atau usaha di Malang Raya"
+					},
+					{
+						"name": "Datang sendiri ke kantor, sekitar 20 menit"
+					}
+				]
+			},
+			"footnote": "Tidak ada biaya administrasi bulanan, tidak ada biaya tutup rekening.",
+			"calc": {
+				"title": "Hitung angsuran",
+				"amount": "Pinjaman yang dibutuhkan",
+				"term": "Lama cicilan",
+				"months": "{n} bulan",
+				"perMonth": "Angsuran per bulan",
+				"fee": "Total jasa",
+				"note": "Perkiraan dengan jasa flat 1,2% per bulan. Angka pasti keluar setelah survei."
+			}
+		},
+		"team": {
+			"title": "Pengurus yang bisa Anda temui",
+			"lead": "Dipilih anggota tiap tiga tahun. Ini jadwal piket pekan ini.",
+			"items": [
+				{
+					"name": "Hj. Siti Mardiyah",
+					"role": "Ketua",
+					"hours": "Senin dan Kamis, 09.00 sampai 14.00"
+				},
+				{
+					"name": "Slamet Riyadi",
+					"role": "Bendahara",
+					"hours": "Setiap hari kerja"
+				},
+				{
+					"name": "Dewi Anggraini",
+					"role": "Petugas loket",
+					"hours": "Senin sampai Sabtu"
+				},
+				{
+					"name": "Rizal Pramudya",
+					"role": "Petugas pinjaman dan survei",
+					"hours": "Selasa sampai Sabtu"
+				},
+				{
+					"name": "Nur Aini",
+					"role": "Sekretaris dan data anggota",
+					"hours": "Senin sampai Jumat"
+				}
+			]
+		},
+		"notes": {
+			"title": "Catatan anggota",
+			"pick": "Pilih catatan",
+			"items": [
+				{
+					"name": "Bu Marsiti",
+					"who": "Penjual sayur, Pasar Klojen",
+					"quote": "Gerobak saya patah as hari Senin. Rabu pinjaman Rp 6 juta cair, Sabtu saya sudah dorong gerobak baru. Angsurannya tertulis jelas, tidak ada tambahan di belakang."
+				},
+				{
+					"name": "Pak Hariyanto",
+					"who": "Guru SD, Sukun",
+					"quote": "Tabungan pendidikan anak saya setor seratus ribu tiap bulan. Juli kemarin cair pas untuk daftar ulang, tanpa pinjam ke siapa-siapa."
+				},
+				{
+					"name": "Mbak Lilik",
+					"who": "Pengrajin tas rotan, Blimbing",
+					"quote": "Tas saya dipajang di rak belakang, tiga bulan pertama tanpa potongan. Dari situ saya ketemu pembeli tetap yang sekarang pesan lewat WhatsApp."
+				},
+				{
+					"name": "Pak Samsul",
+					"who": "Pensiunan, Kedungkandang",
+					"quote": "Tiap Maret saya datang RAT bukan cuma untuk SHU. Laporannya dibacakan sampai angka terakhir, dan boleh ditanya apa saja."
+				}
+			]
+		},
+		"visit": {
+			"title": "Datang ke Jl. Kawi, atau buat janji dulu",
+			"hoursTitle": "Jam buka",
+			"hours": [
+				{
+					"d": "Senin sampai Kamis",
+					"h": "08.00 sampai 15.30"
+				},
+				{
+					"d": "Jumat",
+					"h": "08.00 sampai 15.00"
+				},
+				{
+					"d": "Sabtu (bazar mulai 07.00)",
+					"h": "08.00 sampai 12.00"
+				},
+				{
+					"d": "Minggu dan tanggal merah",
+					"h": "tutup"
+				}
+			],
+			"address": "Jl. Kawi No. 18, Klojen, Kota Malang 65111",
+			"phone": "0821-3300-1818",
+			"map": {
+				"label": "Peta sederhana letak kantor: Jl. Kawi, dekat Pasar Klojen dan alun-alun",
+				"pin": "Kantor kami",
+				"market": "Pasar Klojen",
+				"square": "Alun-alun",
+				"river": "Sungai Brantas",
+				"park": "Parkir motor di halaman"
+			},
+			"wa": "Tanya lewat WhatsApp",
+			"waTitle": "WhatsApp (demo)",
+			"waText": "Ini situs contoh, jadi tombol ini tidak membuka aplikasi apa pun. Di situs asli, tombol ini langsung membuka percakapan dengan petugas.",
+			"form": {
+				"title": "Janji kunjungan",
+				"name": "Nama Anda",
+				"phone": "Nomor HP",
+				"purpose": "Keperluan",
+				"day": "Hari",
+				"time": "Jam",
+				"submit": "Kirim janji",
+				"doneTitle": "Janji tercatat (demo)",
+				"doneText": "Terima kasih, {name}. Kami tunggu hari {day} pukul {time}. Ini situs contoh, jadi tidak ada pesan yang benar-benar terkirim.",
+				"toast": "Janji kunjungan tercatat.",
+				"purposes": [
+					"Jadi anggota baru",
+					"Ajukan pinjaman",
+					"Setor atau tarik simpanan",
+					"Titip jual produk",
+					"Tanya hal lain"
+				],
+				"days": [
+					"Senin",
+					"Selasa",
+					"Rabu",
+					"Kamis",
+					"Jumat",
+					"Sabtu"
+				],
+				"times": [
+					"09.00",
+					"10.00",
+					"11.00",
+					"13.00",
+					"14.00"
+				]
+			}
+		},
+		"faq": {
+			"title": "Yang sering ditanyakan",
+			"items": [
+				{
+					"q": "Berapa biaya untuk jadi anggota?",
+					"a": "Simpanan pokok Rp 100.000 sekali saja, lalu simpanan wajib Rp 50.000 per bulan. Bawa KTP dan satu pas foto. Uang ini tetap milik Anda dan tercatat di buku tabungan."
+				},
+				{
+					"q": "Apakah simpanan saya aman?",
+					"a": "Koperasi kami berbadan hukum, diawasi tiga orang pengawas, dan laporan keuangannya diperiksa lalu dibacakan di RAT setiap Maret. Anda boleh meminta salinan laporannya."
+				},
+				{
+					"q": "Berapa lama pinjaman cair?",
+					"a": "Paling lama tiga hari kerja sejak survei ke tempat usaha Anda. Pinjaman darurat bisa cair di hari yang sama bila berkas lengkap."
+				},
+				{
+					"q": "Boleh melunasi lebih cepat?",
+					"a": "Boleh kapan saja tanpa denda. Jasa hanya dihitung sampai bulan berjalan."
+				},
+				{
+					"q": "Bagaimana kalau telat bayar angsuran?",
+					"a": "Kabari petugas sebelum jatuh tempo. Denda keterlambatan 0,1% dari angsuran per hari, dan bisa dibicarakan ulang bila ada musibah."
+				},
+				{
+					"q": "Apa itu SHU dan kapan dibagi?",
+					"a": "Sisa Hasil Usaha adalah laba koperasi yang dibagi ke anggota setelah RAT bulan Maret, menurut besar simpanan dan seberapa sering Anda memakai layanan kami."
+				}
+			]
+		},
+		"footer": {
+			"about": "Koperasi simpan pinjam milik anggota, berdiri 2009 di Klojen, Kota Malang.",
+			"contact": "Kontak",
+			"hours": "Jam buka",
+			"social": "Media sosial",
+			"social1": "Instagram @lumbungarta.mlg",
+			"social2": "Facebook Koperasi Lumbung Arta",
+			"staff": "Masuk staf",
+			"credit": "Template oleh SumberDev",
+			"rights": "Data pada situs ini hanya contoh."
+		}
+	},
+	"anggota": {
+		"add": "Tambah anggota",
+		"edit": "Ubah anggota",
+		"search": "Cari nama, nomor, wilayah",
+		"filterStatus": "Saring status",
+		"allStatus": "Semua status",
+		"filterWilayah": "Saring wilayah",
+		"allWilayah": "Semua wilayah",
+		"col": {
+			"id": "No. anggota",
+			"name": "Nama",
+			"wilayah": "Wilayah",
+			"job": "Pekerjaan",
+			"joined": "Bergabung",
+			"status": "Status",
+			"saldo": "Total simpanan"
+		}
+	},
+	"simpanan": {
+		"add": "Catat transaksi",
+		"edit": "Ubah transaksi",
+		"search": "Cari nomor atau anggota",
+		"filterJenis": "Saring jenis simpanan",
+		"allJenis": "Semua jenis",
+		"tab": {
+			"mutasi": "Mutasi",
+			"saldo": "Saldo anggota"
+		},
+		"col": {
+			"id": "No. transaksi",
+			"date": "Tanggal",
+			"member": "Anggota",
+			"jenis": "Jenis",
+			"tipe": "Tipe",
+			"kanal": "Kanal",
+			"jumlah": "Jumlah",
+			"saldo": "Saldo"
+		}
+	},
+	"pinjaman": {
+		"add": "Ajukan pinjaman",
+		"edit": "Ubah pinjaman",
+		"search": "Cari nomor atau anggota",
+		"filterStatus": "Saring status pinjaman",
+		"allStatus": "Semua status",
+		"purpose": "Tujuan pinjaman",
+		"rate": "Jasa per bulan (%)",
+		"estimate": "Angsuran per bulan",
+		"monthsShort": "bln",
+		"approve": "Setujui",
+		"reject": "Tolak",
+		"schedule": "Jadwal angsuran",
+		"sched": {
+			"no": "Ke",
+			"due": "Jatuh tempo",
+			"total": "Angsuran"
+		},
+		"col": {
+			"id": "No. pinjaman",
+			"member": "Anggota",
+			"plafon": "Plafon",
+			"tenor": "Tenor dan jasa",
+			"angsuran": "Angsuran",
+			"progress": "Terbayar",
+			"status": "Status"
+		}
+	},
+	"shu": {
+		"params": "Atur pembagian",
+		"search": "Cari anggota",
+		"pool": "SHU yang dibagi (Rp)",
+		"part": {
+			"cadangan": "Cadangan",
+			"jasaSimpanan": "Jasa simpanan",
+			"jasaPinjaman": "Jasa pinjaman",
+			"lain": "Pengurus dan pendidikan"
+		},
+		"col": {
+			"simpanan": "Simpanan",
+			"bunga": "Jasa dibayar",
+			"jasaSimpanan": "Jasa simpanan",
+			"jasaPinjaman": "Jasa pinjaman",
+			"total": "SHU diterima"
+		}
+	},
+	"kas": {
+		"add": "Tambah jurnal",
+		"edit": "Ubah jurnal",
+		"search": "Cari uraian atau nomor",
+		"pending": "Belum ada",
+		"col": {
+			"date": "Tanggal",
+			"uraian": "Uraian",
+			"akun": "Akun",
+			"arah": "Arah",
+			"jumlah": "Jumlah",
+			"saldo": "Saldo"
+		}
+	}
+}
